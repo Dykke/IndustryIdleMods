@@ -8,7 +8,7 @@ Built with the help of AI. Fully tested manually.
 
 ## Mods
 
-- **Insight**: a window of factory stats the game does not show. Product flows (made, used, net, time to empty), building stats with value per second, why buildings stopped and what to do about it, Build and Research buttons, and a camera that moves to the buildings you click. Read only: it never changes the game.
+- **Insight**: a window of factory stats the game does not show. Product flows (made, used, net, time to empty) with a trend line, building stats with value per second, why buildings stopped and what to do about it, Why short (the chain from a short product to its first cause), a search box on every tab, alerts while you play, Build and Research buttons, and a camera that moves to the buildings you click. Read only: it never changes the game.
 - **Hello**: a test mod. It shows how many mods loaded when the map opens.
 
 Settings > Mods (at the bottom of the game's settings list) shows every installed mod with a switch to turn it off, its settings, and what it says it does ("Read only, no network").
@@ -17,11 +17,11 @@ Settings > Mods (at the bottom of the game's settings list) shows every installe
 
 Get the zips from the [Releases](../../releases) page:
 
-- `IndustryIdleMods-<version>.zip`: everything (the loader and every mod). Most players want this one.
+- `IndustryIdleMods-<release>.zip`: everything (the loader and every mod). Most players want this one.
 - `IndustryIdleModLoader-<version>.zip`: the loader alone. Every mod needs it.
 - `IndustryIdleInsight-<version>.zip`, `IndustryIdleHello-<version>.zip`: one mod each, used with the loader zip.
 
-Each zip has a `.sha256` file next to it. To check a download, open PowerShell in the download folder and run `Get-FileHash .\IndustryIdleMods-0.6.0.zip`; the hash must match the first word of the `.sha256` file.
+Each zip has a `.sha256` file next to it. To check a download, open PowerShell in the download folder and run `Get-FileHash .\IndustryIdleMods-1.0.0.zip`; the hash must match the first word of the `.sha256` file.
 
 ## Install
 
